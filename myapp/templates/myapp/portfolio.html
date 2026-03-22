@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <title>Жоба {{ num }}</title>
+</head>
+<body>
+    <h2>Жоба нөмірі: {{ num }}</h2>
+    <p>Бұл {{ num }}-ші жобаның беті. Мұнда жоба туралы толық ақпарат орналасады.</p>
+    <p>
+        <a href="/projects/{{ num|add:"-1" }}">Алдыңғы</a> |
+        <a href="/projects/{{ num|add:"1" }}">Келесі</a>
+    </p>
+    <a href="/">Басты бетке оралу</a>
+</body>
+</html>
